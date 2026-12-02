@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- AdMob: aplikacija „Swiss Road Info“ (napravljena 26.11.2026 kao nepovezana – posle objave na Play-u
+    <!-- 02.12.2026 prebačeno na AdMob aplikaciju povezanu sa Play-om ~3376300811 (stara nepovezana ~2109211361 ostaje, sakriti posle produkcije).
+          AdMob: aplikacija „Swiss Road Info“ (napravljena 26.11.2026 kao nepovezana – posle objave na Play-u
          na OVOJ ISTOJ kliknuti „Aggiungi store“, nikad ponovo „Aggiungi app“; podsetnik 4a, tačka 19).
          Debug verzija ima Google-ove probne ID-jeve u src/debug/res/values/admob.xml. -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-7920431183682527~2109211361</string>
-    <string name="admob_banner_id" translatable="false">ca-app-pub-7920431183682527/2416333122</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-7920431183682527~3376300811</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-7920431183682527/5037714303</string>
     <!-- interstitial pri otvaranju autoputa -->
-    <string name="admob_interstitial_id" translatable="false">ca-app-pub-7920431183682527/9436910737</string>
+    <string name="admob_interstitial_id" translatable="false">ca-app-pub-7920431183682527/1182229770</string>
 </resources>
